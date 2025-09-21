@@ -1,8 +1,14 @@
 # Detalhamento dos Módulos
 
-O sistema do **Recicla Aí** é composto por vários módulos, cada um responsável por uma funcionalidade específica. A seguir, detalhamos cada módulo idealizado para o sistema:
+O sistema do **Recicla Aí** é composto por vários módulos, cada um responsável por uma funcionalidade específica. 
+
+![Diagrama de Arquitetura Geral](./assets/arquitetura-geral.png)
+
+A seguir, detalhamos cada módulo idealizado para o sistema:
 
 ## Módulos do Lado do Servidor (backend)
+
+![Diagrama do Servidor](./assets/arquitetura-backend.png)
 
 1. **Autenticação** - Gerenciamento de registro e login de usuários.
     - O módulo de autenticação é responsável por garantir que apenas usuários autorizados possam acessar o sistema. Ele inclui funcionalidades como registro de novos usuários, login, recuperação de senha e verificação de identidade.
@@ -43,7 +49,11 @@ O sistema do **Recicla Aí** é composto por vários módulos, cada um responsá
 ## Módulos Relacionados à Banco de Dados
 O banco de dados é uma parte crucial do sistema, sendo responsável por persistir todas as informações necessárias para o funcionamento do aplicativo. 
 
+![Diagrama do Banco de Dados](./assets/arquitetura-banco-de-dados.png)
+
 O uso de queries SQL diretamente no código pode ser evitado com a utilização de ferramentas como sqlc, que geram funções específicas para interagir com o banco de dados, melhorando a segurança e a manutenção do código.
+
+Uma nota importante é que a vantagem do sqlc em relação ao uso de ORMs (Object-Relational Mappers) é que ele permite um controle mais direto e eficiente sobre as consultas SQL, evitando a complexidade e o overhead que os ORMs podem introduzir. Com o sqlc, os desenvolvedores podem escrever consultas SQL otimizadas e específicas para suas necessidades, enquanto ainda se beneficiam da geração automática de código para interagir com o banco de dados.
 
 Os principais módulos relacionados ao banco de dados incluem:
 - **Módulo de Funções SQL** - Responsável por todas as operações de leitura e escrita no banco de dados, geradas pelo sqlc.
@@ -51,6 +61,8 @@ Os principais módulos relacionados ao banco de dados incluem:
 
 ## Módulos do Lado do Cliente (frontend)
 O frontend do aplicativo é desenvolvido utilizando Flutter, proporcionando uma interface amigável e responsiva para os usuários.
+
+![Diagrama do Servidor](./assets/arquitetura-frontend.png)
 
 Os principais módulos do frontend incluem:
 - **Interface do Usuário** - Componentes visuais que permitem a interação dos usuários com o aplicativo.
