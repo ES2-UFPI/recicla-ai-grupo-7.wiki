@@ -19,6 +19,11 @@ A arquitetura do sistema, baseada na Clean Architecture, garante modularidade e 
 - Monetizar o aplicativo por meio de taxas cobradas de recicladoras.
 
 ## Arquitetura do Sistema
+
+A arquitetura do sistema é baseada na Clean Architecture, que promove a separação de responsabilidades e facilita a manutenção e escalabilidade do aplicativo. A seguir está uma visão geral de como o projeto está estruturado:
+
+![Diagrama de Arquitetura Geral](./assets/arquitetura-geral.png)
+
 1. [Detalahamento de Módulos](./DetalhamentoDeModulos.md) - Descrição e definição das funcionalidade providas por cada módulo. De forma a melhor ilustrar as funcionalidades de tais módulos.
 2. [Padrões de Projeto](./PadroesDeProjeto.md) - Padrões de design utilizados no desenvolvimento do aplicativo.
 3. [Detalhes de Implantação](./DetalhesDeImplantação.md) - Detalhamento de como cada parte do sistema deverá ser mapeada fisicamente de forma a atender requisitos funcionais e não funcionais da aplicação.
