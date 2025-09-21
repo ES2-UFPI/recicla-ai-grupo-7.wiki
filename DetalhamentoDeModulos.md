@@ -2,7 +2,7 @@
 
 O sistema do **Recicla Aí** é composto por vários módulos, cada um responsável por uma funcionalidade específica. A seguir, detalhamos cada módulo idealizado para o sistema:
 
-## Módulos Gerais
+## Módulos do Lado do Servidor (backend)
 
 1. **Autenticação** - Gerenciamento de registro e login de usuários.
     - O módulo de autenticação é responsável por garantir que apenas usuários autorizados possam acessar o sistema. Ele inclui funcionalidades como registro de novos usuários, login, recuperação de senha e verificação de identidade.
@@ -34,6 +34,11 @@ O sistema do **Recicla Aí** é composto por vários módulos, cada um responsá
 10. **Suporte** - Atendimento ao cliente e resolução de problemas.
     - Este módulo oferece suporte aos usuários, permitindo que eles entrem em contato com a equipe de atendimento ao cliente para resolver problemas, tirar dúvidas e fornecer feedback sobre o aplicativo.
     - Funcionalidades como FAQs, chat de suporte e formulários de contato podem ser incluídas para garantir que os usuários recebam a assistência necessária de forma rápida e eficiente.
+
+11. **Repository** - Módulo que abstrai a camada de acesso a dados, permitindo que o sistema interaja com o banco de dados de forma independente da tecnologia utilizada.
+    - Por exemplo, um repositório de usuários pode fornecer métodos para buscar, adicionar, atualizar e deletar usuários, sem expor os detalhes de como esses dados são armazenados ou recuperados.
+    
+    - O Repository será construído utilizando as funções geradas pelo sqlc para realizar operações de consultas necessárias.
 
 ## Módulos Relacionados à Banco de Dados
 O banco de dados é uma parte crucial do sistema, sendo responsável por persistir todas as informações necessárias para o funcionamento do aplicativo. 
