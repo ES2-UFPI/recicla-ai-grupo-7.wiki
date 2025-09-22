@@ -2,7 +2,7 @@
 
 Uma representação em diagrama do mapeamento físico da aplicação:
 
-<img width="1084" height="536" alt="image" src="https://github.com/user-attachments/assets/d6cae3df-12e7-4bc4-9bb8-46e424bc00fd" />
+<img width="1100" height="534" alt="image" src="https://github.com/user-attachments/assets/c90a8bf3-fbe0-4f3e-ab91-e60e55f02b07" />
 
 
 A aplicação mobile atua como cliente e se comunica com o servidor através de requisições HTTPS, utilizando uma API REST para enviar e receber dados. O servidor, por sua vez, é responsável por processar as requisições da aplicação e interagir com o banco de dados PostgreSQL, utilizando o protocolo nativo do PostgreSQL sobre TCP/IP para execução de queries e recuperação de informações.
