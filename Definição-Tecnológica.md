@@ -1,7 +1,5 @@
 ### Definição Tecnológica
 
-### Definição Tecnológica
-
 - **Dart/Flutter (Front-end / Aplicação Mobile)**
   - Utilizado para desenvolvimento multiplataforma (Android e iOS) com uma única base de código.  
   - Proporciona rapidez no desenvolvimento e grande suporte da comunidade.  
