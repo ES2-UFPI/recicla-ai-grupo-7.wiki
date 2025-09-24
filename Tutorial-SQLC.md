@@ -212,4 +212,6 @@ class User:
 u = User(id=1, name="Maria", email="maria@example.com")
 
 ```
+### Arquivo `queries.py`
+
 
