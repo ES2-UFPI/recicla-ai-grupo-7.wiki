@@ -51,21 +51,55 @@ sqlc version
 
 Um projeto SQLC normalmente segue esta estrutura:
 
-    meu_app/
-    │
-    ├── android/         # Código específico para Android (Java/Kotlin, Gradle)
-    ├── build/           # Arquivos gerados automaticamente durante a compilação
-    ├── ios/             # Código específico para iOS (Swift/Objective-C, Xcode)
-    ├── lib/             # Código Dart principal do app
-    │   ├── main.dart    # Ponto de entrada do aplicativo
-    │   └── ...          # Outros arquivos/folders organizados pelo dev
-    ├── test/            # Testes unitários e de widget
-    ├── web/             # Suporte para aplicações Flutter Web
-    ├── windows/         # Código específico para Windows (se habilitado)
-    ├── linux/           # Código específico para Linux (se habilitado)
-    ├── macos/           # Código específico para macOS (se habilitado)
-    ├── pubspec.yaml     # Configurações do projeto e dependências
-    ├── pubspec.lock     # Versões exatas das dependências
-    └── README.md        # Informações sobre o projeto
+    my_app/
+    │            
+    ├── db/             
+    │   ├── schema.sql  # Estrutura do banco
+    │   └── query.sql   # Consultas SQL
+    └── sqlc.yaml       # Configuração do SQLC
+
+
+### Arquivo `sqlc.yaml`  
+Este é o arquivo de configuração do SQLC, define como o código será gerado.
+
+Ex:
+```
+version: "2"
+plugins:
+  - name: "py"
+    wasm:
+      url: "https://downloads.sqlc.dev/plugin/sqlc-gen-python_1.0.0.wasm"
+      sha256: "aca83e1f59f8ffdc604774c2f6f9eb321a2b23e07dc83fc12289d25305fa065b"
+sql:
+  - schema: "db/schema.sql"
+    queries: "db/query.sql"
+    engine: "postgresql"
+    codegen:
+      - plugin: "py"
+        out: "db/gen_python"
+        options:
+          package: "mypackage"
+          emit_sync_querier: true
+          emit_async_querier: false
+          # outros opcionais se quiser, como limite de parâmetros etc
+```  
+ 
+`version: "2"` → versão da configuração do SQLC.
+
+`schema` → aponta para o arquivo com a definição do banco (schema.sql).
+
+`queries` → aponta para o arquivo com as queries (query.sql).
+
+`engine` → define o banco de dados (ex.: postgresql, mysql, sqlite).
+
+`gen` → define a linguagem e pasta de saída:
+
+`python` → o SQLC vai gerar código Python.
+
+`out: "db/gen"` → o código gerado será colocado na pasta db/gen/.
+
+`plugins` → plugins para o código em python
+
+### Arquivo `sqlc.yaml` 
 
 
