@@ -8,7 +8,7 @@ O SQLC é uma ferramenta que converte queries SQL em código tipado. Você escre
 
 O SQLC é escrito em Go, por isso precisamos instalar o Go primeiro.
 
-### - Linux(Ubuntu/Mint)
+### Linux(Ubuntu/Mint)
 
 Execute o seguinte comando para intalar:
 ```
@@ -16,7 +16,7 @@ sudo apt update
 sudo apt install golang-go -y
 
 ``` 
-### - Windows
+### Windows
 1.Vá até o site oficial do Go: [https://go.dev/dl/](https://go.dev/dl/)
 
 2.Baixe o instalador `.msi` (Windows Installer).
@@ -30,17 +30,17 @@ go version
 
 ## Instalando SQLC
 
-### - Linux 
+### Linux 
 ```
 go install github.com/sqlc-dev/sqlc/cmd/sqlc@latest
 ```
 
-### - Windows 
+### Windows 
 ```
 go install github.com/sqlc-dev/sqlc/cmd/sqlc@latest
 ```
 
-No Windows, adicione %USERPROFILE%\go\bin ao PATH se necessário.
+No Windows, adicione `%USERPROFILE%\go\bin` ao `PATH` se necessário.
 
 Verifique a instalação:
 ```
@@ -84,22 +84,43 @@ sql:
           # outros opcionais se quiser, como limite de parâmetros etc
 ```  
  
-`version: "2"` → versão da configuração do SQLC.
+- `version: "2"` → versão da configuração do SQLC.
 
-`schema` → aponta para o arquivo com a definição do banco (schema.sql).
+- `schema` → aponta para o arquivo com a definição do banco (schema.sql).
 
-`queries` → aponta para o arquivo com as queries (query.sql).
+- `queries` → aponta para o arquivo com as queries (query.sql).
 
-`engine` → define o banco de dados (ex.: postgresql, mysql, sqlite).
+- `engine` → define o banco de dados (ex.: postgresql, mysql, sqlite).
 
-`gen` → define a linguagem e pasta de saída:
+- `gen` → define a linguagem e pasta de saída:
 
-`python` → o SQLC vai gerar código Python.
+- `python` → o SQLC vai gerar código Python.
 
-`out: "db/gen"` → o código gerado será colocado na pasta db/gen/.
+- `out: "db/gen"` → o código gerado será colocado na pasta db/gen/.
 
-`plugins` → plugins para o código em python
+- `plugins` → plugins para o código em python
 
-### Arquivo `sqlc.yaml` 
+### Arquivo `schema.sql`
+Este arquivo define a estrutura do banco de dados.
+É nele que descrevemos tabelas, colunas, chaves primárias, estrangeiras etc.
 
+```
+CREATE TABLE users (
+    id SERIAL PRIMARY KEY,
+    name TEXT NOT NULL,
+    email TEXT UNIQUE NOT NULL
+);
+
+```
+- `CREATE TABLE users` → cria a tabela users.
+
+- `id SERIAL PRIMARY KEY` → cria a coluna id, que será numérica, auto-incrementada e chave primária.
+
+- `name TEXT NOT NULL` → coluna obrigatória para armazenar o nome.
+
+- `email TEXT UNIQUE NOT NULL` → coluna obrigatória que não pode se repetir (garante unicidade de e-mail).
+ 
+Esse arquivo serve de base para o SQLC gerar as classes Python. (`models.py`)
+
+### Arquivo `query.sql`
 
