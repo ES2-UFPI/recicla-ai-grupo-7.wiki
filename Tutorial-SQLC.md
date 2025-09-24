@@ -190,4 +190,26 @@ Isso significa que o SQLC gerou código Python pronto para usar no projeto.
 
 ## Código Gerado
 
+### Arquivo `models.py`
+
+```
+from dataclasses import dataclass
+
+@dataclass
+class User:
+    id: int
+    name: str
+    email: str
+
+```
+- Cada tabela do banco vira uma dataclass.
+
+- Os campos são tipados de acordo com o schema.sql.
+
+- No Python, você pode instanciar `User` como se fosse uma entidade normal:
+
+```python
+u = User(id=1, name="Maria", email="maria@example.com")
+
+```
 
