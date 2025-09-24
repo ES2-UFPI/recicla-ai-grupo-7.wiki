@@ -16,8 +16,11 @@ sudo apt install golang-go -y
 ``` 
 ### - Windows
 1.Vá até o site oficial do Go: [https://go.dev/dl/](https://go.dev/dl/)
+
 2.Baixe o instalador `.msi` (Windows Installer).
+
 3.Execute o instalador.
+
 4.Abra o Prompt de Comando (cmd) ou PowerShell e verifique:
 ```
 go version
