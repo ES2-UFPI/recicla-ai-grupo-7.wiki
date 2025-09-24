@@ -51,10 +51,21 @@ sqlc version
 
 Um projeto SQLC normalmente segue esta estrutura:
 
-myapp/
-├── db/
-│   ├── schema.sql     # Estrutura do banco
-│   └── query.sql      # Consultas SQL
-└── sqlc.yaml          # Configuração do SQLC
+    meu_app/
+    │
+    ├── android/         # Código específico para Android (Java/Kotlin, Gradle)
+    ├── build/           # Arquivos gerados automaticamente durante a compilação
+    ├── ios/             # Código específico para iOS (Swift/Objective-C, Xcode)
+    ├── lib/             # Código Dart principal do app
+    │   ├── main.dart    # Ponto de entrada do aplicativo
+    │   └── ...          # Outros arquivos/folders organizados pelo dev
+    ├── test/            # Testes unitários e de widget
+    ├── web/             # Suporte para aplicações Flutter Web
+    ├── windows/         # Código específico para Windows (se habilitado)
+    ├── linux/           # Código específico para Linux (se habilitado)
+    ├── macos/           # Código específico para macOS (se habilitado)
+    ├── pubspec.yaml     # Configurações do projeto e dependências
+    ├── pubspec.lock     # Versões exatas das dependências
+    └── README.md        # Informações sobre o projeto
 
 
