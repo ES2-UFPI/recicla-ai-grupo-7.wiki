@@ -124,3 +124,46 @@ Esse arquivo serve de base para o SQLC gerar as classes Python. (`models.py`)
 
 ### Arquivo `query.sql`
 
+Este arquivo contém as queries SQL que serão transformadas em funções Python.
+
+Exemplo:
+
+```
+-- name: GetUserByID :one
+SELECT * FROM users WHERE id = $1;
+
+-- name: ListUsers :many
+SELECT * FROM users ORDER BY id;
+
+-- name: CreateUser :one
+INSERT INTO users (name, email)
+VALUES ($1, $2)
+RETURNING *;
+
+```
+
+SQL utiliza comentários especiais no código SQL para gerar as funções em python. Observe que em cada query, é adcionado um comentário informando o nome da função, retorno e argumentos.
+
+- (`-- name:`) → cada query precisa de um nome e um tipo de retorno.
+
+- `GetUserByID` → nome da função que será gerada.
+
+- `:one` → indica que a query retorna um único registro.
+
+- `:many` → indica que a query retorna vários registros.
+
+- `:exec` → indica que a query só executa (sem retorno).
+
+- `$1`, `$2` → parâmetros posicionais.
+
+    `$1` será substituído pelo primeiro argumento da função Python.
+
+    `$2` será substituído pelo segundo argumento, e assim por diante.
+
+- `RETURNING *` → no caso do INSERT, retorna o registro recém-criado.
+
+Esse arquivo serve de modelo para gerar as funções Python (`queries.py`).
+
+
+## Gerando o código
+
