@@ -9,6 +9,8 @@ O SQLC é uma ferramenta que converte queries SQL em código tipado. Você escre
 O SQLC é escrito em Go, por isso precisamos instalar o Go primeiro.
 
 ### - Linux(Ubuntu/Mint)
+
+Execute o seguinte comando para intalar:
 ```
 sudo apt update
 sudo apt install golang-go -y
@@ -26,6 +28,33 @@ sudo apt install golang-go -y
 go version
 ```
 
+## Instalando SQLC
 
+### - Linux 
+```
+go install github.com/sqlc-dev/sqlc/cmd/sqlc@latest
+```
+
+### - Windows 
+```
+go install github.com/sqlc-dev/sqlc/cmd/sqlc@latest
+```
+
+No Windows, adicione %USERPROFILE%\go\bin ao PATH se necessário.
+
+Verifique a instalação:
+```
+sqlc version
+```
+
+## Estrutura de Diretórios 
+
+Um projeto SQLC normalmente segue esta estrutura:
+
+myapp/
+├── db/
+│   ├── schema.sql     # Estrutura do banco
+│   └── query.sql      # Consultas SQL
+└── sqlc.yaml          # Configuração do SQLC
 
 
