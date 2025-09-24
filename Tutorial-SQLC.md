@@ -63,7 +63,7 @@ Um projeto SQLC normalmente segue esta estrutura:
 Este é o arquivo de configuração do SQLC, define como o código será gerado.
 
 Ex:
-```
+```yaml
 version: "2"
 plugins:
   - name: "py"
@@ -104,7 +104,7 @@ sql:
 Este arquivo define a estrutura do banco de dados.
 É nele que descrevemos tabelas, colunas, chaves primárias, estrangeiras etc.
 
-```
+```sql
 CREATE TABLE users (
     id SERIAL PRIMARY KEY,
     name TEXT NOT NULL,
@@ -128,7 +128,7 @@ Este arquivo contém as queries SQL que serão transformadas em funções Python
 
 Exemplo:
 
-```
+```sql
 -- name: GetUserByID :one
 SELECT * FROM users WHERE id = $1;
 
@@ -192,7 +192,7 @@ Isso significa que o SQLC gerou código Python pronto para usar no projeto.
 
 ### Arquivo `models.py`
 
-```
+```python
 from dataclasses import dataclass
 
 @dataclass
