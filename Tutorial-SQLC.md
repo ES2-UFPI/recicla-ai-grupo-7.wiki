@@ -167,3 +167,27 @@ Esse arquivo serve de modelo para gerar as funções Python (`queries.py`).
 
 ## Gerando o código
 
+Agora que temos todos os arquivos (`schema.sql`, `query.sql`, `sqlc.yaml`), podemos rodar:
+
+```
+sqlc generate
+```
+
+O SQLC irá 
+- Ler o schema.sql para entender a estrutura do banco.
+
+- Ler o query.sql para transformar cada query em uma função Python.
+
+- Criar a pasta db/gen/ com os arquivos gerados automaticamente.
+
+Estrutura Resultante:
+
+     db/gen/
+     ├── models.py    # Representa tabelas do banco como classes Python
+     └── queries.py   # Contém funções para executar cada query
+
+Isso significa que o SQLC gerou código Python pronto para usar no projeto.
+
+## Código Gerado
+
+
