@@ -409,3 +409,8 @@ Ao gerar automaticamente funções a partir de queries SQL declaradas, ele elimi
 - Desempenho previsível: como o SQL é escrito pelo desenvolvedor e não gerado por ORM de forma automática, é possível otimizar cada consulta conforme a necessidade do sistema.
 
 Em resumo, o SQLC fornece produtividade, segurança e clareza, permitindo que times de desenvolvimento mantenham um controle direto sobre as queries sem abrir mão de boas práticas de engenharia de software.
+
+
+## Vídeo Tutorial
+
+[link do vídeo tutorial](https://www.youtube.com/watch?v=Jhmf4-Y3VNI)
