@@ -46,6 +46,50 @@ Verifique a instalação:
 ```
 sqlc version
 ```
+## Bibliotecas necessárias
+Para que o SQLC funcione corretamente com Python, precisamos instalar algumas bibliotecas adicionais que serão usadas pelo código gerado. A principal é o SQLAlchemy, que serve como motor de conexão e execução de queries no banco de dados.
+
+### Instalação
+```
+pip install sqlalchemy
+```
+### O que é o SQLAlchemy?
+O SQLAlchemy é uma biblioteca Python que facilita a comunicação com bancos de dados.
+Ele permite:
+- Abrir conexões com diferentes bancos (SQLite, PostgreSQL, MySQL etc.).
+
+- Executar queries SQL diretamente.
+
+- Gerenciar transactions (commit e rollback).
+
+- Integrar com ferramentas de geração de código, como o SQLC.
+
+## Mini exemplo de conexão
+```
+from sqlalchemy import create_engine
+
+# Exemplo com SQLite (arquivo local)
+engine = create_engine("sqlite:///example.db")
+
+# Abre uma conexão
+with engine.connect() as conn:
+    result = conn.execute("SELECT sqlite_version();")
+    version = result.fetchone()
+    print("Versão do SQLite:", version[0])
+
+```
+
+Nesse exemplo simples:
+
+- É criado um engine apontando para um banco SQLite (`example.db`).
+
+- É aberto uma conexão (`with engine.connect() as conn`).
+
+- É executado uma query (`SELECT sqlite_version();`).
+
+- Por fim, o resultado é lido por  `fetchone()`.
+
+Esse é exatamente o tipo de conexão que o código gerado pelo SQLC vai usar para executar as queries transformadas em funções Python.
 
 ## Estrutura de Diretórios 
 
