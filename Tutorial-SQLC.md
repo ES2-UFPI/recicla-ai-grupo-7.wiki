@@ -107,7 +107,7 @@ Este arquivo define a estrutura do banco de dados.
 ```sql
 
 CREATE TABLE IF NOT EXISTS users (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    id SERIAL PRIMARY KEY,
     name TEXT NOT NULL,
     email TEXT NOT NULL
 );
@@ -116,7 +116,7 @@ CREATE TABLE IF NOT EXISTS users (
 ```
 - `CREATE TABLE users` → cria a tabela users.
 
-- `id INTEGER PRIMARY KEY` → cria a coluna id, que será numérica, auto-incrementada e chave primária.
+- `id SERIAL PRIMARY KEY` → cria a coluna id, que será numérica, auto-incrementada e chave primária.
 
 - `name TEXT NOT NULL` → coluna obrigatória para armazenar o nome.
 
@@ -164,7 +164,7 @@ SQL utiliza comentários especiais no código SQL para gerar as funções em pyt
 
 - `RETURNING *` → no caso do INSERT, retorna o registro recém-criado.
 
-Esse arquivo serve de modelo para gerar as funções Python (`queries.py`).
+Esse arquivo serve de modelo para gerar as funções Python (`query.py`).
 
 
 ## Gerando o código
@@ -215,7 +215,7 @@ class User:
 u = User(id=1, name="Maria", email="maria@example.com")
 
 ```
-### Arquivo `queries.py`
+### Arquivo `query.py`
 O SQLC vai gerar, a partir dos modelos mostrados anteriormente, o seguinte arquivo:
 
 ```python
@@ -281,3 +281,87 @@ class Querier:
             )
 ```
 
+`class Querier`:
+Essa classe é um cliente de acesso ao banco. Cada função dentro dela corresponde a uma query definida em query.sql.
+
+- `create_user`: insere um novo usuário no banco e retorna um objeto models.User.
+
+- `get_user_by_id`: busca um único usuário pelo id.
+
+- `list_users`: retorna todos os usuários como um iterador de objetos models.User.
+
+Em resumo: você escreve SQL puro → o SQLC transforma isso em funções Python tipadas, prontas para serem usadas no repositório da API.
+
+
+## Exemplo prático com SQLite
+Agora um código para testas as funções geradas pelo SQLC com SQLite (mais simples que Postgres, apenas para exemplificação).
+
+```python
+import sqlalchemy
+from db.gen_python.query import Querier
+
+def main():
+    # Criar engine para SQLite (arquivo local chamado example.db)
+    engine = sqlalchemy.create_engine("sqlite:///example.db")
+
+    # Usando begin(), a transação é commitada automaticamente
+    with engine.begin() as conn:
+        # Criar tabela se não existir
+        conn.execute(sqlalchemy.text("""
+        CREATE TABLE IF NOT EXISTS users (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            name TEXT NOT NULL,
+            email TEXT NOT NULL
+        )
+        """))
+
+        # Instanciar o cliente SQLC
+        querier = Querier(conn)
+
+        # Criar alguns usuários
+        u1 = querier.create_user(name="Alice", email="alice@example.com")
+        u2 = querier.create_user(name="Bob", email="bob@example.com")
+
+        print("✅ Usuários criados:")
+        print(u1)
+        print(u2)
+
+        # Buscar um usuário por ID
+        user = querier.get_user_by_id(id=1)
+        print("\n🔍 Usuário com ID=1:")
+        print(user)
+
+        # Listar todos os usuários
+        print("\n📋 Todos os usuários:")
+        for u in querier.list_users():
+            print(u)
+
+    # Aqui a conexão foi automaticamente fechada e commitada
+    print("\n🔒 Conexão fechada e dados salvos no banco.")
+
+if __name__ == "__main__":
+    main()
+
+```
+
+Esse teste cria um banco SQLite para testes usando SQLAlchemy, passa a conexão para o Querier criado com o SQLC e, utilizando as funções criadas usando SQLC, insere e retorna exemplos de usuários testes.
+
+## Conclusão
+
+O SQLC traz uma abordagem poderosa para unir o melhor dos dois mundos: a flexibilidade do SQL puro com a segurança e organização de código fortemente tipado.
+
+Ao gerar automaticamente funções a partir de queries SQL declaradas, ele elimina boa parte do boilerplate que normalmente precisaríamos escrever para interagir com o banco de dados. Isso significa menos erros de digitação em strings SQL, menos risco de inconsistências e maior produtividade no desenvolvimento.
+
+✅ Principais vantagens práticas:
+
+- Segurança de tipos: as queries são analisadas em tempo de compilação, garantindo que parâmetros, colunas e retornos sejam compatíveis com os modelos definidos.
+
+- Eliminação de SQL dinâmico em strings espalhadas: toda a lógica de banco fica centralizada em arquivos `.sql`, gerando funções de acesso claras e reutilizáveis.
+
+- Integração limpa com o ORM ou conexão direta: no caso do Python, o SQLC gera métodos prontos para uso com `sqlalchemy`, o que facilita tanto projetos pequenos (SQLite local) quanto grandes (PostgreSQL em produção).
+
+- Manutenção facilitada: ao alterar uma query no arquivo `.sql`, o SQLC regenera as funções, evitando que inconsistências se espalhem pelo código.
+
+- Desempenho previsível: como o SQL é escrito pelo desenvolvedor e não gerado por ORM de forma automática, é possível otimizar cada consulta conforme a necessidade do sistema.
+
+Em resumo, o SQLC fornece produtividade, segurança e clareza, permitindo que times de desenvolvimento mantenham um controle direto sobre as queries sem abrir mão de boas práticas de engenharia de software.
