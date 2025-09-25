@@ -65,7 +65,7 @@ Ele permite:
 - Integrar com ferramentas de geração de código, como o SQLC.
 
 ## Mini exemplo de conexão
-```
+```python
 from sqlalchemy import create_engine
 
 # Exemplo com SQLite (arquivo local)
