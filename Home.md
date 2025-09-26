@@ -34,7 +34,7 @@ A arquitetura do sistema é baseada na Clean Architecture, que promove a separa�
 Foram desenvolvidos tutoriais para auxiliar no desenvolvimento do aplicativo:
 1. [Flutter](./TutorialFlutter.md) - O framework utilizado para o desenvolvimento do aplicativo móvel.
 2. [Python com Flask](./TutorialPythonFlask.md) - A linguagem e framework escolhidos para o backend.
-3. [Sqlc](./TutorialSqlc.md) - A ferramenta utilizada para gerar funções python a partir de consultas SQL.
+3. [Sqlc](./Tutorial-SQLC) - A ferramenta utilizada para gerar funções python a partir de consultas SQL.
 4. [Banco de Dados com PostgreSQL](./TutorialPostgreSQL.md) - O sistema de gerenciamento de banco de dados relacional escolhido.
 
 ## Equipe
