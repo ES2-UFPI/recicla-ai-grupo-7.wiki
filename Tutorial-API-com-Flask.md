@@ -1,8 +1,6 @@
 
 #Tutorial API com Flask
 
-# Tutorial API Simples com Flask
-
 ## O Flask
 O Flask é **um microframework web escrito em Python**, conhecido por sua simplicidade, flexibilidade e facilidade de uso. Diferente de frameworks mais robustos, como o Django, o Flask não impõe uma estrutura rígida, permitindo que o desenvolvedor construa aplicações de forma mais livre e incremental.
 
