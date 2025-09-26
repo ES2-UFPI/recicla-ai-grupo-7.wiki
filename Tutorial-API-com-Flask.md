@@ -1,6 +1,9 @@
 
 #Tutorial API com Flask
 
+<img width="640" height="400" alt="image" src="https://github.com/user-attachments/assets/bb80ab57-4793-4973-a995-dd3e6bae3033" />
+
+
 ## O Flask
 O Flask é **um microframework web escrito em Python**, conhecido por sua simplicidade, flexibilidade e facilidade de uso. Diferente de frameworks mais robustos, como o Django, o Flask não impõe uma estrutura rígida, permitindo que o desenvolvedor construa aplicações de forma mais livre e incremental.
 
