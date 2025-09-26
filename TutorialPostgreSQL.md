@@ -109,3 +109,8 @@ Com isso, foram realizadas as operações de create, read, update e delete, todo
 O **PostgreSQL** se destaca como um banco de dados completo, gratuito e de código aberto, oferecendo confiabilidade, desempenho e flexibilidade.  
 Sua compatibilidade com o padrão SQL, suporte a consultas complexas e extensibilidade permitem atender desde pequenos projetos até aplicações corporativas de grande escala.  
 Além disso, a comunidade ativa e a ampla documentação tornam o PostgreSQL uma solução segura e sustentável para o longo prazo.  
+
+---
+
+## Link do Youtube
+https://youtu.be/h6yoitVxdQs
