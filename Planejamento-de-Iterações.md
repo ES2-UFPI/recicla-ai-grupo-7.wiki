@@ -36,7 +36,7 @@
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
 
-...| ... |...| ... |... |<ul><li>[ ] </li></ul>|
+|...| ... |...| ... |... |<ul><li>[ ] </li></ul>|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
