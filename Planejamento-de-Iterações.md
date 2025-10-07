@@ -35,8 +35,12 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
+|[Autenticação de Usuarios](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/1)| Criar as telas de login e cadastro |[#22](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/22) | 8 |[João Gabriel](https://github.com/joeCavZero) |<ul><li>[ ] </li></ul>|
+|[Autenticação de Usuarios](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/1)|  |  |  | |  |
+|[Autenticação de Usuarios](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/1)|  |  |  |  |  |
 
-|...| ... |...| ... |... |<ul><li>[ ] </li></ul>|
+
+
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
