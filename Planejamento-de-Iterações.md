@@ -51,7 +51,7 @@
 |[Agendamento de Coleta](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/2)|Desenvolver a lógica para capturar as informações da coleta|[#35](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/35)|10|[Antônio Enzo](https://github.com/EnzoFerreiraN)|<ul><li>[ ] </li></ul>|
 |[Agendamento de Coleta](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/2)|Implementar a lógica para enviar o pedido de coleta|[#36](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/36)|10|[Antônio Enzo](https://github.com/EnzoFerreiraN)|<ul><li>[ ] </li></ul>|
 |[Estruturação do Projeto](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/38)|Implementar a estrutura do projeto BACK-END|[#38](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/38)|20|[João Gabriel](https://github.com/joeCavZero)|<ul><li>[x] </li></ul>|
-
+|[Estruturação do Projeto](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/37)|Implementar a estrutura do projeto FRONT-END|[#37](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/37)|20|[João Gabriel](https://github.com/joeCavZero)|<ul><li>[ ] </li></ul>|
 
 
 
