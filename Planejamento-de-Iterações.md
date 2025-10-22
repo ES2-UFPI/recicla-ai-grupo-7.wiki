@@ -36,7 +36,7 @@
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
 |[Autenticação de Usuarios](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/1)| Criar as telas de login e cadastro |[#22](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/22) | 8 |[João Gabriel](https://github.com/joeCavZero) |<ul><li>[ ] </li></ul>|
-|[Autenticação de Usuarios](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/1)|Desenvolver a lógica de cadastro de novos usuários e a funcionalidade de login  | [#23](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/23) | 15 | [Antônio Enzo](https://github.com/EnzoFerreiraN) | <ul><li>[ ] </li></ul> |
+|[Autenticação de Usuarios](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/1)|Desenvolver a lógica de cadastro de novos usuários e a funcionalidade de login  | [#23](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/23) | 15 | [Antônio Enzo](https://github.com/EnzoFerreiraN) | <ul><li>[x] </li></ul> |
 |[Autenticação de Usuarios](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/1)| Definir Endpoints | [#39](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/24) | 15 | [Antônio Enzo](https://github.com/EnzoFerreiraN) | <ul><li>[ ] </li></ul> |
 |[Mapa Interativo de Coleta](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/4)|Configuração da API de Mapas|[#25](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/25)|10 |[Miguel Anjo](https://github.com/Anjinho01) | <ul><li>[ ] </li></ul> |
 |[Mapa Interativo de Coleta](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/4)|Exibição dos Pontos de Coleta|[#26](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/26)|10 |[Luís Henrique](https://github.com/luislhd22) | <ul><li>[ ] </li></ul> |
