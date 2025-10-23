@@ -34,7 +34,7 @@ A arquitetura do sistema é baseada na Clean Architecture, que promove a separa�
 Foram desenvolvidos tutoriais para auxiliar no desenvolvimento do aplicativo:
 1. [Flutter](https://github.com/ES2-UFPI/recicla-ai-grupo-7/wiki/TutorialFlutter) - O framework utilizado para o desenvolvimento do aplicativo móvel.
 2. [Python com Flask](https://github.com/ES2-UFPI/recicla-ai-grupo-7/wiki/TutorialPythonFlask) - A linguagem e framework escolhidos para o backend.
-3. ~~[Sqlc](https://github.com/ES2-UFPI/recicla-ai-grupo-7/wiki/Tutorial-SQLC) - A ferramenta utilizada para gerar funções python a partir de consultas SQL.~~ Depreciado
+3. ~~[Sqlc](https://github.com/ES2-UFPI/recicla-ai-grupo-7/wiki/Tutorial-SQLC) - A ferramenta utilizada para gerar funções python a partir de consultas SQL.~~ Depreciado\n
 SUBSTITUIÇÃO - SQLAlchemy
 4. [Banco de Dados com PostgreSQL](https://github.com/ES2-UFPI/recicla-ai-grupo-7/wiki/TutorialPostgreSQL) - O sistema de gerenciamento de banco de dados relacional escolhido.
 
