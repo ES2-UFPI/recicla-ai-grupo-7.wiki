@@ -18,7 +18,7 @@
 | Descrição | Valor |
 |:--- |:--- |
 | Data de Início | 09/10/2025|
-| Data de Término| 21/10/2025 |
+| Data de Término| 23/10/2025 |
 | Total de Pontos | 19 |
 | Duração | 14 dias |
 | Líder | [Luís Henrique](https://github.com/luislhd22) |
@@ -58,30 +58,45 @@
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
 |:---|:---|:---|
-| ... | ... | ... |
-| ... | ... | ... |
-| ... | ... | ... |
+| **Antonio Enzo Ferreira do Nascimento** | Executou com sucesso as tarefas do Frontend e Backend, criando interfaces funcionais. | 1.0 |
+| **João Gabriel Freitas Cavalcante** | Executou atividades do Backend e da organização da Sprint. | 1.0 |
+| **Luis Henrique da Silva Monteiro** | Executou com sucesso o desenvolvimento de Models no Backend, garantindo consistência dos dados. | 1.0 |
+| **Miguel Anjo Maciel Medeiros** | Executou com sucesso as funções no Backend, atuando em Repositories e Endpoints com eficiência. | 1.0 |
 
 ## Sprint Review
 
 ### Planejado
 
-- ...
+- Criar as telas de login, cadastro, home page, configurações e modo dark/light.
+- Implementar a lógica de autenticação e cadastro de novos usuários.
+- Definir os endpoints necessários para a comunicação entre front-end e back-end.
+- Estruturar o projeto de forma modularizada, com organização das pastas e configuração do ambiente via Docker.
+- Implementar a tela de perfil do usuário e a página de educação ambiental integrada.
+- Configurar a base de persistência de dados.
 
 ### Implementado
 
-- ...
+- Estrutura do projeto organizada e modularizada, com uso do Docker Compose.
+- Telas de login, cadastro, home page e configurações.
+- Autenticação de usuários, com endpoints definidos.
+- Implementação da tela de perfil e da página de educação ambiental finalizadas.
+- Migração de Flask para FastAPI.
+- Persistência de dados parcialmente implementada, ficando para a próxima sprint sua finalização.
 
 ## Sprint Retrospective
 
 ### Problemas
 
-- ...
+- A equipe enfrentou dificuldades iniciais devido à adaptação às novas ferramentas utilizadas no projeto.
+- A sprint não foi bem planejada, resultando em uma organização confusa das tarefas e do cronograma.
+- Ocorreram problemas técnicos com a manipulação do banco de dados SQLC, que precisou ser substituído pelo SQLAlchemy, além de dificuldades com o Flask, posteriormente trocado pelo FastAPI.
 
 ### Ações
 
-- ...
-
+- Realizar um planejamento mais detalhado na próxima sprint, com melhor divisão de tarefas e seleção criteriosa dos itens a serem implementados.
+- Manter as ferramentas atuais, evitando trocas durante a execução das próximas sprints.
+- Otimizar as daily meetings, aprimorando a comunicação entre os membros da equipe e garantindo maior alinhamento no andamento das atividades.
+- Utilizar a experiência adquirida nesta sprint para aperfeiçoar a execução das próximas iterações, aplicando os aprendizados obtidos nos processos e decisões técnicas.
 
 ***
 
