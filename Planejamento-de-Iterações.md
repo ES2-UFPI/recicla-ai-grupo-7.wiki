@@ -9,7 +9,7 @@
 | Data | Versão | Descrição | Ator
 | --- | --- | --- | ---|
 | 06/10/2025 | 0.1 | Sprint 1: Planejamento | [Antônio Enzo](https://github.com/EnzoFerreiraN) |
-|  | ... |  |  
+| 30/10/2025 | 0.2 | Sprint 1: Retrospectiva |  [Luis Henrique](https://github.com/luislhd22) |
 
 
 # 1º Iteração
