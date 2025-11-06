@@ -102,11 +102,11 @@
 
 # 2º Iteração
 
-| Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
+| Backlog Item | Atividade | Issues | Pontos | Finalizada
 |:---|:---|:---|:--- |:---|:---|
-|Agendamento de Coleta| - | - | - | - | - 
-|Mapa Interativo| - | - | - | - | - 
-|Login e Cadastro| - | - | - | - | - 
+|Agendamento de Coleta| - | - | - | - 
+|Mapa Interativo| - | - | - | - 
+|Login e Cadastro| - | - | - | - 
 
 
 ***
