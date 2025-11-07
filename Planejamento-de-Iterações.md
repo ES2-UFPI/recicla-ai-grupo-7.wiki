@@ -104,9 +104,11 @@
 
 | Backlog Item | Atividade | Issues | Pontos | Finalizada
 |:---|:---|:---|:--- |:---|
-|Agendamento de Coleta| - | - | - | - 
-|Mapa Interativo| - | - | - | - 
-|Login e Cadastro| - | - | - | - 
+|[Agendamento de Coleta](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/2)| Criar tela de formulário para agendamento de coleta|[#33](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/33)| 10 |<ul><li>[] </li></ul>
+|[Mapa Interativo](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/4)| Cadastro de Endereço do Usuário| [#57](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/57) [#58](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/58) | 20|<ul><li>[] </li></ul> 
+|[Mapa Interativo](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/4)| Configuração da API de Mapas| [#25](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/25)| 10|<ul><li>[] </li></ul>
+|[Mapa Interativo](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/4)| Criação da Tela de Mapa Interativo| [#26](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/26) [#28](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/28) [#29](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/29) | 20|<ul><li>[] </li></ul>
+|[Autenticação de Usuários](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/1)| Implementação do Login| [#59](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/59)| 10|<ul><li>[] </li></ul> 
 
 
 ***
