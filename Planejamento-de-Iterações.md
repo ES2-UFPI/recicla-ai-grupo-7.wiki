@@ -3,14 +3,14 @@
 # Atalhos
 - [1ª Iteração]()
 - [2ª Iteração]()
-- [3ª Iteração]()
+
 
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Ator
 | --- | --- | --- | ---|
 | 06/10/2025 | 0.1 | Sprint 1: Planejamento | [Antônio Enzo](https://github.com/EnzoFerreiraN) |
 | 30/10/2025 | 0.2 | Sprint 1: Retrospectiva |  [Luis Henrique](https://github.com/luislhd22) |
-
+| 30/10/2025 | 0.3 | Sprint 2: Retrospectiva |  [Luis Henrique](https://github.com/luislhd22) |
 
 # 1º Iteração
 
@@ -102,6 +102,25 @@
 
 # 2º Iteração
 
+## Informações do Sprint
+| Descrição | Valor |
+|:--- |:--- |
+| Data de Início | 06/11/2025|
+| Data de Término| 20/11/2025 |
+| Total de Pontos | 70 |
+| Duração | 14 dias |
+| Líder | [João Gabriel](https://github.com/joeCavZero) |
+
+## Papéis
+| Papel | Nome |
+|:---|:---|
+|Líder, Scrum Master, Desenvolvedor e Revisor|[João Gabriel](https://github.com/joeCavZero)|
+| Dono do Produto, Desenvolvedor e Revisor|[Antônio Enzo](https://github.com/EnzoFerreiraN)|
+| Desenvolvedor e Revisor|[Miguel Anjo](https://github.com/Anjinho01)|
+| Desenvolvedor e Revisor|[Luis Henrique](https://github.com/luislhd22)|
+
+
+## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Finalizada
 |:---|:---|:---|:--- |:---|
 |[Agendamento de Coleta](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/2)| Criar tela de formulário para agendamento de coleta|[#33](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/33)| 10 |<ul><li>✅ </li></ul>
@@ -110,8 +129,43 @@
 |[Mapa Interativo](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/4)| Criação da Tela de Mapa Interativo| [#26](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/26) [#28](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/28) [#29](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/29) | 20|<ul><li>[] </li></ul>
 |[Autenticação de Usuários](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/1)| Implementação do Login| [#59](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/59)| 10|<ul><li>✅</li></ul> 
 
+## Avaliação do Desempenho
+| Membro | Desempenho | Avaliação
+|:---|:---|:---|
+| **Antonio Enzo Ferreira do Nascimento** | Concluiu de forma eficiente todo o trabalho focado no Backend. | 1.0 |
+| **João Gabriel Freitas Cavalcante** | Concluiu de forma eficiente todo o trabalho focado no Frontend. | 1.0 |
+| **Luis Henrique da Silva Monteiro** | Concluiu de forma eficiente todo o trabalho focado no Frontend. | 1.0 |
+| **Miguel Anjo Maciel Medeiros** | Concluiu de forma eficiente todo o trabalho focado no Backend. | 1.0 |
 
-***
 
-# 3º Iteração
-...
+## Atividades da Iteração realizada pelos Membros
+| Membro | Atividade
+|:---|:---|
+| [Antonio Enzo]()  | Concluiu de forma eficiente todo o trabalho focado no Backend. | 
+| [João Gabriel](https://github.com/joeCavZero)  | Concluiu de forma eficiente todo o trabalho focado no Frontend. | 
+| [Luis Henrique](https://github.com/luislhd22) | Concluiu de forma eficiente todo o trabalho focado no Frontend. | 
+| [Miguel Anjo](https://github.com/[Anjinho01](https://github.com/Anjinho01))  | Concluiu de forma eficiente todo o trabalho focado no Backend. | 
+
+## Sprint Review
+### Planejado
+- Criar tela de formulário para agendamento de coleta
+- Cadastro de Endereço do Usuário
+- Configuração da API de Mapas
+- Criação da Tela de Mapa Interativo
+- Implementação do Login
+
+### Implementado
+- Criar tela de formulário para agendamento de coleta
+- Implementação do Login
+- Configuração da API de Mapas
+- Integração entre Frontend e Backend
+
+## Sprint Retrospective
+### Problemas Identificados
+- Uma parte significativa do escopo não foi entregue, mostrando que a quantidade de atividades foi superestimada e/ou mal distribuída.
+- A comunicação entre os membros não foi efetiva, causando dúvidas nas implementações.
+
+### Ações de Melhoria
+- Melhorar o planejamento de Sprint em conjunto com todos os membros, fazendo uma melhor divisão das tarefas a serem implementadas, bem como o custo de cada uma delas.
+- Melhorar a comunicação entre os membros, sobretudo nas dailys, garantindo que todos estão no mesmo ritmo.
+
