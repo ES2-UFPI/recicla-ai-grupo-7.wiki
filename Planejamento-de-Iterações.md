@@ -132,10 +132,10 @@
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
 |:---|:---|:---|
-| **Antonio Enzo Ferreira do Nascimento** | Concluiu de forma eficiente todo o trabalho focado no Backend. | 1.0 |
-| **João Gabriel Freitas Cavalcante** | Concluiu de forma eficiente todo o trabalho focado no Frontend. | 1.0 |
-| **Luis Henrique da Silva Monteiro** | Concluiu de forma eficiente todo o trabalho focado no Frontend. | 1.0 |
-| **Miguel Anjo Maciel Medeiros** | Concluiu de forma eficiente todo o trabalho focado no Backend. | 1.0 |
+| **Antonio Enzo Ferreira do Nascimento** | Concluiu de forma eficiente todo o trabalho focado no Backend. | 1.5 |
+| **João Gabriel Freitas Cavalcante** | Concluiu de forma eficiente todo o trabalho focado no Frontend. | 1.5 |
+| **Luis Henrique da Silva Monteiro** | Concluiu o trabalho focado no Frontend. | 0.5 |
+| **Miguel Anjo Maciel Medeiros** | Concluiu o trabalho focado no Backend. | 0.5 |
 
 
 ## Atividades da Iteração realizada pelos Membros
@@ -143,8 +143,8 @@
 |:---|:---|
 | [Antonio Enzo]()  | Concluiu de forma eficiente todo o trabalho focado no Backend. | 
 | [João Gabriel](https://github.com/joeCavZero)  | Concluiu de forma eficiente todo o trabalho focado no Frontend. | 
-| [Luis Henrique](https://github.com/luislhd22) | Concluiu de forma eficiente todo o trabalho focado no Frontend. | 
-| [Miguel Anjo](https://github.com/[Anjinho01](https://github.com/Anjinho01))  | Concluiu de forma eficiente todo o trabalho focado no Backend. | 
+| [Luis Henrique](https://github.com/luislhd22) | Concluiu o trabalho focado no Frontend. | 
+| [Miguel Anjo](https://github.com/[Anjinho01](https://github.com/Anjinho01))  | Concluiu o trabalho focado no Backend. | 
 
 ## Sprint Review
 ### Planejado
