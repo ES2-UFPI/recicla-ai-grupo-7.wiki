@@ -10,7 +10,7 @@
 | --- | --- | --- | ---|
 | 06/10/2025 | 0.1 | Sprint 1: Planejamento | [Antônio Enzo](https://github.com/EnzoFerreiraN) |
 | 30/10/2025 | 0.2 | Sprint 1: Retrospectiva |  [Luis Henrique](https://github.com/luislhd22) |
-| 30/10/2025 | 0.3 | Sprint 2: Retrospectiva |  [Luis Henrique](https://github.com/luislhd22) |
+| 24/11/2025 | 0.3 | Sprint 2: Retrospectiva |  [Luis Henrique](https://github.com/luislhd22) |
 
 # 1º Iteração
 
