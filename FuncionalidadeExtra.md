@@ -4,7 +4,7 @@ Desenvolvido por: [Luis Henrique da Silva Monteiro](https://github.com/luislhd22
 
 ### Mapa Interativo de Coleta (Issue #4 — Prioridade P0)
 
-> **Funcionalidade selecionada (P0 do backlog):** **Mapa Interativo de Coleta** (**Issue #4**)
+> **Funcionalidade selecionada (P0 do backlog):** **Mapa Interativo de Coleta** (**Issue #4**) \
 > **Objetivo:** Exibir no mapa os pontos de coleta disponíveis, permitir **visualização de detalhes**, **filtragem por tipo de resíduo** e **atualização automática** dos pontos, com base em coletas registradas por produtores e endereços cadastrados pelos usuários.
 
 ---
