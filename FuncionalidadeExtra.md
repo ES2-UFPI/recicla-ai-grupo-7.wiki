@@ -1,6 +1,8 @@
-Implementação de funcionalidade extra no aplicativo como Avaliação Final.
+### Implementação de funcionalidade extra no aplicativo como Avaliação Final.
 
-Mapa Interativo de Coleta (Issue #4 — Prioridade P0)
+Desenvolvido por: [Luis Henrique da Silva Monteiro](https://github.com/luislhd22)
+
+### Mapa Interativo de Coleta (Issue #4 — Prioridade P0)
 
 > **Funcionalidade selecionada (P0 do backlog):** **Mapa Interativo de Coleta** (**Issue #4**)
 > **Objetivo:** Exibir no mapa os pontos de coleta disponíveis, permitir **visualização de detalhes**, **filtragem por tipo de resíduo** e **atualização automática** dos pontos, com base em coletas registradas por produtores e endereços cadastrados pelos usuários.
@@ -33,7 +35,7 @@ A seguir estão as atividades realizadas para entrega da funcionalidade, cada um
 
 Disponibilizar uma rota no backend que retorne os pontos necessários para renderizar os pins no mapa (id, status, latitude, longitude e endereço legível).
 
-### Implementação (resumo)
+Implementação:
 
 * Criado/ajustado endpoint no router de resíduos para servir os dados do mapa.
 * Consulta ao banco vinculando:
@@ -53,7 +55,7 @@ O Swagger passou a retornar uma lista de pontos com as coordenadas necessárias 
 
 Exibir no mapa, com pins, a localização de todos os resíduos disponíveis para coleta.
 
-### Implementação (resumo)
+Implementação:
 
 * Criação da tela do mapa com `flutter_map`.
 * Criação de model para representar os pontos (`PickupPoint`).
@@ -78,7 +80,7 @@ Ao clicar em um pin no mapa, permitir ao coletor ver informações essenciais:
 * volume/peso estimado
 * horário de disponibilidade (data/hora agendada)
 
-### Implementação (resumo)
+Implementação:
 
 * Adição de interação nos marcadores (ex.: tooltip/dialog/modal).
 * Na ação de clique, exibição do resumo do ponto (dados vindos do backend).
@@ -96,7 +98,7 @@ O coletor passou a ter visibilidade do que será coletado antes de se deslocar a
 
 Permitir filtrar os pontos de coleta por tipo de resíduo (ex.: plástico, vidro, papel).
 
-### Implementação (resumo)
+Implementação:
 
 * Implementação de UI de filtro (dropdown, chips ou menu).
 * Ao alterar o filtro:
@@ -117,7 +119,7 @@ O coletor consegue organizar rotas e focar em um tipo específico de material.
 
 Atualizar automaticamente os pontos no mapa quando novas coletas forem adicionadas/confirmadas, sem recarregar a página.
 
-### Implementação (resumo)
+Implementação:
 
 * Implementado mecanismo de atualização periódica (polling) no frontend:
 
@@ -141,7 +143,7 @@ A coleta exigia `address_id`, porém o usuário final não conhece o ID, e o sis
 
 Permitir cadastro real de endereço com coordenadas no backend.
 
-### Implementação (resumo)
+Implementação:
 
 * Criada rota de cadastro de endereço (ex.: `/address/register`) no backend.
 * Validação e persistência de:
@@ -162,7 +164,7 @@ O backend passou a armazenar endereços corretamente e suportar o fluxo do mapa.
 
 Criar tela para o usuário cadastrar endereço de forma simples, pedindo permissão de localização quando necessário.
 
-### Implementação (resumo)
+Implementação:
 
 * Criada tela `RegisterAddressPage` com formulário:
 
@@ -202,21 +204,21 @@ Usuário consegue cadastrar endereço sem conhecer coordenadas manualmente.
 
 ---
 
-## 5. Evidências de desenvolvimento (linkagem com issues)
+## 5. Evidências de desenvolvimento 
 
 Funcionalidade P0 (principal):
 
-* **Mapa Interativo de Coleta — #4**
+* **Mapa Interativo de Coleta — [#4](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/4)**
 
 Sub-issues implementadas:
 
-* **[back] Configuração da API de Mapas — #25**
-* **[front] Exibição dos Pontos de Coleta — #26**
-* **Detalhamento dos Pontos de Coleta — #27**
-* **[front] Implementação de Filtros — #28**
-* **[front] Atualização do Mapa em Tempo Real — #29**
-* **[back] Cadastro de endereço do usuário — #57**
-* **[front] Criar tela de cadastro de endereço — #58**
+* **[back] Configuração da API de Mapas — [#25](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/25)**
+* **[front] Exibição dos Pontos de Coleta — [#26](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/26)**
+* **Detalhamento dos Pontos de Coleta — [#27](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/27)**
+* **[front] Implementação de Filtros — [#28](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/28)**
+* **[front] Atualização do Mapa em Tempo Real — [#29](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/29)**
+* **[back] Cadastro de endereço do usuário — [#57](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/57)**
+* **[front] Criar tela de cadastro de endereço — [#58](https://github.com/ES2-UFPI/recicla-ai-grupo-7/issues/58)**
 
 ---
 
