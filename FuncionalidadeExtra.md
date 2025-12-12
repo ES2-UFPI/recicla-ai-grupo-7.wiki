@@ -21,9 +21,9 @@ A funcionalidade “Mapa Interativo de Coleta” conecta **dados do backend** (c
 
 ---
 
-## 2. Atividades desenvolvidas (com vínculo às issues)
+## 2. Atividades desenvolvidas 
 
-A seguir estão as atividades realizadas para entrega da funcionalidade, cada uma **com a issue correspondente** (conforme exigência do professor).
+A seguir estão as atividades realizadas para entrega da funcionalidade, cada uma **com a issue correspondente**.
 
 ---
 
@@ -223,7 +223,7 @@ Sub-issues implementadas:
 ## 6. Vídeo de Apresentação:
 
 ✅ **Vídeo apresentando o uso da funcionalidade implementada**
-**Link:** 
+* **Link:** 
 
 ---
 
