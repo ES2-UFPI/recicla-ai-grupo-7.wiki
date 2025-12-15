@@ -221,37 +221,37 @@ Novo desenvolvedores podem iniciar o backend e imediatamente ter dados para test
 │ Frontend (Flutter)                                              │
 │ ┌─────────────────────────────────────────────────────────────┐ │
 │ │ HistoryPage                                                 │ │
-│ │ - initState(): chama ApiService.getHistory()               │ │
-│ │ - setState(items): renderiza cards com coletas             │ │
-│ │ - Pull-to-refresh: recarrega lista                         │ │
+│ │ - initState(): chama ApiService.getHistory()                │ │
+│ │ - setState(items): renderiza cards com coletas              │ │
+│ │ - Pull-to-refresh: recarrega lista                          │ │
 │ └─────────────────────────────────────────────────────────────┘ │
 └──────────────────────────────┬──────────────────────────────────┘
                                │ HTTP GET /residue/history
                                │ + Bearer token + query params
                                ↓
-┌──────────────────────────────────────────────────────────────────┐
+┌─────────────────────────────────────────────────────────────────┐
 │ Backend (FastAPI)                                               │
 │ ┌──────────────────────────────────────────────────────────────┐│
-│ │ residue_router.py                                           ││
-│ │ GET /history: valida token, extrai user_id, chama repo    ││
+│ │ residue_router.py                                            ││
+│ │ GET /history: valida token, extrai user_id, chama repo       ││
 │ └──────────────────────────────────────────────────────────────┘│
 │ ┌──────────────────────────────────────────────────────────────┐│
-│ │ ResidueRepo.get_producer_collection_history()              ││
-│ │ - query PickupRequest.producer_id == user_id               ││
-│ │ - join com Address (latitude/longitude)                    ││
-│ │ - join com PickupRequestItem → RecyclableMaterial          ││
-│ │ - aplicar filtros (status, data)                           ││
-│ │ - paginação (offset, limit)                                ││
-│ │ - retorna lista ordenada por created_at DESC               ││
+│ │ ResidueRepo.get_producer_collection_history()                ││
+│ │ - query PickupRequest.producer_id == user_id                 ││
+│ │ - join com Address (latitude/longitude)                      ││
+│ │ - join com PickupRequestItem → RecyclableMaterial            ││
+│ │ - aplicar filtros (status, data)                             ││
+│ │ - paginação (offset, limit)                                  ││
+│ │ - retorna lista ordenada por created_at DESC                 ││
 │ └──────────────────────────────────────────────────────────────┘│
 │ ┌──────────────────────────────────────────────────────────────┐│
-│ │ Database (SQLite/PostgreSQL)                                ││
-│ │ - pickup_requests (id, producer_id, address_id, status)    ││
-│ │ - addresses (id, user_id, street, city, latitude)          ││
-│ │ - pickup_request_items (request_id, material_id, qty)      ││
-│ │ - recyclable_materials (id, type, description)             ││
+│ │ Database (SQLite/PostgreSQL)                                 ││
+│ │ - pickup_requests (id, producer_id, address_id, status)      ││
+│ │ - addresses (id, user_id, street, city, latitude)            ││
+│ │ - pickup_request_items (request_id, material_id, qty)        ││
+│ │ - recyclable_materials (id, type, description)               ││
 │ └──────────────────────────────────────────────────────────────┘│
-└──────────────────────────────────────────────────────────────────┘
+└─────────────────────────────────────────────────────────────────┘
 ```
 
 ---
@@ -292,6 +292,8 @@ Sub-tasks implementadas:
 * **[front] [Tela de Histórico de Coletas](https://github.com/ES2-UFPI/recicla-ai-grupo-7/commit/d580baf4e4c60301e9c44ba834b0a6667630e387)**
 * **[front] [Integração com API de Histórico](https://github.com/ES2-UFPI/recicla-ai-grupo-7/commit/d580baf4e4c60301e9c44ba834b0a6667630e387)**
 * **[back] [Seed de Dados de Teste](https://github.com/ES2-UFPI/recicla-ai-grupo-7/commit/adf01db1fa57992c991c27ce2294f6a255a77d76)**
+
+* [Vídeo demonstrando](https://youtu.be/hIezVTxaDJ0)
 
 ---
 
